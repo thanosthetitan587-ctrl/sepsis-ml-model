@@ -1,0 +1,8 @@
+flask
+flask-cors
+gunicorn
+pandas>=2.2.0
+numpy<2.0.0
+xgboost>=2.0.3
+scikit-learn>=1.4.0
+numpy
